@@ -1,0 +1,7 @@
+anthropic
+psycopg2-binary
+python-dotenv
+reportlab
+pandas
+python-jobspy
+apache-airflow
